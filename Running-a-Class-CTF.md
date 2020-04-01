@@ -1,10 +1,9 @@
 # Setup
 Before starting make sure that you have the following info:
 *  **AMAZON_ACCESS_KEY** & **AMAZON_SECRET_KEY** ( You have to generate a new pair every time for security reasons, you can do that [here](https://console.aws.amazon.com/iam/home?region=us-west-1#/security_credentials) ( or get the currently available one from our password manager. )
-* **GIT_DEPLOY_USER** & **GIT_DEPLOY_TOKEN** ( You can retrieve these tokens [here](https://git.seclab.cs.ucsb.edu/ictf/ictf-framework/-/settings/repository/deploy_token/create#js-deploy-tokens) )
 
 Now clone and setup the ictf-framework:
-*  `git clone https://git.seclab.cs.ucsb.edu/ictf/ictf-framework`
+*  `git clone https://github.com/shellphish/ictf-framework.git`
 * `mkvirtualenv -p $(which python3) ictf`
 * `workon ictf`
 * `cd ictf-framework`
