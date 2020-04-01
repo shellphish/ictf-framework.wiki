@@ -14,7 +14,7 @@ Now clone and setup the ictf-framework:
      * **secret**: used to start the game and interact with the database REST API. 
 
 # Configure the game
-Now you need to edit the game_config.json in ./ictf-framework/ with all the info about the registered teams and the registered services. Follow the default file to understand how to do that.
+Now you need to create the **game_config.json** ./ictf-framework/ with all the info about the registered teams and the registered services. Follow the example file **game_config.example.json** located in the root directory to understand how to do that.
 How to organize the service's folder is described [here](Service-Details).
 
 # Forging the machines
