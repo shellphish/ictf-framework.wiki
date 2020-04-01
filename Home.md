@@ -7,7 +7,7 @@
     *  [Service Testing](Service-Testing)
     *  [Service Example](Service-Example)
 # Setup the registration website
-*  [Setup registration website](iCTF-regwebsite-registration)
+*  [Setup registration website](registration-website)
 
 # Developing the iCTF Framework
 *  [Routing and Networking](routing-and-networking)
