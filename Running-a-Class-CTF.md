@@ -29,9 +29,6 @@ How to organize the service's folder is described [here](Service-Details).
      * AWS_SUBNET: Every VPC needs a subnet to be reachable from outside. Just put the ID of an existent Subnet inside the VPC specified in AWS_VPC.
   * **export_env_aws_us-west-2.sh**
      * Ignore this file, it's just here if we want to spawn multiple games on multiple regions.
-  * **export_env_git.sh**
-     * GIT_DEPLOY_USER: name of the token to clone the ictf-framework repository from Gitlab.
-     * GIT_DEPLOY_TOKEN: the actual value of the token.
   * **export_env_ictf.sh**
      * ICTF_USER: the name of the user that will be used in the teamvm.
      * ICTF_USER_PASSWORD: the password for the user that will be used in the teamvm.
