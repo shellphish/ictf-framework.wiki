@@ -7,6 +7,7 @@ Now clone and setup the ictf-framework:
 * `mkvirtualenv -p $(which python3) ictf`
 * `workon ictf`
 * `cd ictf-framework`
+* `sudo apt install virtualbox`
 * ``sudo ./install_all_requirements `echo $VIRTUAL_ENV` ``
 * `./make_secrets.sh`
      * **mysql**: password for the database MySQL.
