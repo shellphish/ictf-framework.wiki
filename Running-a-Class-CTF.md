@@ -56,7 +56,7 @@ Then, if this is your first time running the ictf-framework in this AWS instance
 
 Now you are ready to instantiate a game.
 
-* `cd ictf-framework/ares/aws && ../full_bootstrap_game.sh "$AWS_ACCESS_KEY" "$AWS_SECRET_KEY" "$AWS_REGION"  <GAME_CONFIG_JSON_PATH> [-d|--dev-mode]`
+* `cd ictf-framework/ares/aws && ./full_bootstrap_game.sh "$AWS_ACCESS_KEY" "$AWS_SECRET_KEY" "$AWS_REGION"  <GAME_CONFIG_JSON_PATH> [-d|--dev-mode]`
     * `--dev-mode`: this option if set lets you run the infrastructure in developing mode (i.e. the components get deployed on cheaper instances)
 * If everything worked correctly you will find:
   * **SSH_CONFIG_FILE**: this file contains the configuration to easily access all the machines in the game.
