@@ -8,7 +8,7 @@ Now clone and setup the ictf-framework:
 * `workon ictf`
 * `cd ictf-framework`
 * `sudo apt install virtualbox`
-* ``sudo ./install_all_requirements `echo $VIRTUAL_ENV` ``
+* ``sudo -E ./install_all_requirements `echo $VIRTUAL_ENV` ``
 * `./make_secrets.sh`
      * **mysql**: password for the database MySQL.
      * **salt**: salt used for the database password. 
